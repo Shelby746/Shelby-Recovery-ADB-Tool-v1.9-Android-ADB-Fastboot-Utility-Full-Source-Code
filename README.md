@@ -117,31 +117,6 @@ Use this tool at your own risk.
 - Native Fastboot Protocol
 - Gradle
 
-📂 Project Structure
-
-Shelby-Recovery-ADB-Tool/
-│
-├── APK/
-│   ├── Shelby_ADB_Tool_v1.9-release.apk
-│   └── Shelby_ADB_Tool_v1.9-debug.apk
-│
-├── Source/
-│   └── Shelby_v1.9_Android/
-│       ├── app/
-│       ├── gradle/
-│       ├── build.bat
-│       ├── build.gradle.kts
-│       └── README files
-│
-├── CHANGELOG.md
-├── LICENSE
-├── SHA256SUMS.txt
-└── README.md
-
-👨‍💻 Developer
-
-Shelby
-
 Independent Android tool development project.
 
 📜 License
