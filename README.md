@@ -1,141 +1,118 @@
-🚀 Shelby Recovery ADB Tool
+<h1 align="center">Shelby Recovery ADB Tool v1.9</h1>
 
-A powerful native Android utility for ADB, Fastboot, USB device management and firmware flashing.
+<p align="center">
+  Native Android utility for ADB, Fastboot and firmware flashing over USB OTG.<br />
+  No PC, no external ADB binary, no root required on the host device.
+</p>
 
-Shelby Recovery ADB Tool brings essential device management and flashing operations directly to Android. Built with Kotlin and Jetpack Compose, it communicates with connected devices through USB OTG without requiring a PC, external ADB binary or root access on the device running the tool.
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Android%207.0%2B-3DDC84?style=flat-square" alt="Android 7.0+" />
+  <img src="https://img.shields.io/badge/language-Kotlin-7F52FF?style=flat-square" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=flat-square" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license" />
+</p>
 
-Designed with Transsion devices in mind (Infinix, TECNO and itel), while keeping the underlying ADB and Fastboot protocol implementation generic.
+<p align="center">
+  <a href="../../releases">Releases</a> &nbsp;·&nbsp;
+  <a href="#overview">Overview</a> &nbsp;·&nbsp;
+  <a href="#features">Features</a> &nbsp;·&nbsp;
+  <a href="#requirements">Requirements</a> &nbsp;·&nbsp;
+  <a href="#build">Build</a>
+</p>
 
-✨ Features
+---
 
-📱 USB Device Manager
+## Overview
 
-- Detect connected USB devices.
+Shelby Recovery ADB Tool brings device management and flashing operations to an
+Android phone acting as USB host. The ADB and Fastboot protocol stacks are
+implemented natively over the Android USB Host API, so the app does not depend
+on a desktop, an external `adb` binary, or root access on the phone running it.
+
+The tooling is designed with Transsion devices (Infinix, TECNO, itel) in mind,
+while the underlying protocol implementation stays generic.
+
+## Features
+
+### USB device manager
+
+- Detect attached USB devices.
 - Identify ADB, Fastboot, Fastbootd and MTP interfaces.
-- Display USB device information and descriptors.
+- Display device descriptors and interface information.
 
-⚡ ADB Mode
+### ADB mode
 
-- Connect and authenticate through RSA.
-- Execute ADB shell commands.
-- Read device properties.
-- Push and pull files.
-- Reboot into System, Recovery, Bootloader, Sideload and Fastbootd.
+- RSA authentication and connection handling.
+- Shell command execution and property reads.
+- File push and pull.
+- Reboot into system, recovery, bootloader, sideload and Fastbootd.
 
-🔧 Fastboot Mode
+### Fastboot mode
 
-- Read Fastboot variables.
-- Inspect device slots.
-- Flash individual partitions.
-- Erase partitions.
-- Switch active slots.
-- Reboot device.
+- Read Fastboot variables and inspect device slots.
+- Flash and erase individual partitions.
+- Switch active slots and reboot the device.
 
-📦 Fastboot Flasher
+### Fastboot flasher
 
-- Load stock firmware ZIP files.
-- Analyze firmware packages.
-- Detect partition images.
-- Identify Transsion firmware.
-- Flash supported partition images in sequence.
-- Skip sensitive partitions by default.
+- Load and analyse stock firmware ZIP packages.
+- Detect partition images and Transsion firmware layout.
+- Flash supported images in sequence, skipping sensitive partitions by default.
 
-🌐 GSI Flash
+### GSI flash
 
-- Select a Generic System Image.
-- Select boot and vbmeta images.
-- Flash the required image sequence.
-- Automatic Fastboot connection.
+- Select a Generic System Image with matching boot and vbmeta images.
+- Flash the required image sequence with automatic Fastboot connection.
 
-🔓 Root / Unroot
+### Root and unroot
 
 - Flash patched boot and vbmeta images.
 - Restore stock boot and vbmeta images.
-- Manage image selections before flashing.
+- Manage image selection before flashing.
 
-💾 Empty Partition Method
+### Empty partition method
 
-- Free product and system_ext partitions.
-- Flash GSI images using the empty partition method.
-- Designed for supported devices with limited available super partition space.
+- Free `product` and `system_ext` partitions.
+- Flash GSI images on devices with limited `super` partition space.
 
-🛠️ Additional Improvements
+### Reliability
 
-- Automatic ADB-to-Bootloader switching.
-- Automatic Fastbootd switching when required.
-- USB reconnection handling.
-- Image format detection.
-- File selection and CLEAR options.
-- CLEAR ALL support.
-- Live terminal logs.
-- Flash sequence failure reporting.
+- Automatic ADB to bootloader and Fastbootd transitions.
+- USB reconnection handling and image format detection.
+- Live terminal log with per-step failure reporting.
 
-🆕 What's New in v1.9
-
-- Automatic Fastbootd detection and switching.
-- Improved USB connection handling.
-- Automatic ADB-to-Bootloader transition.
-- Self-connecting GSI, Root/Unroot and Empty Partition tools.
-- Improved flashing sequence management.
-- Better Fastboot connection status reporting.
-- Improved error handling when Fastbootd is unavailable.
-
-📋 Requirements
+## Requirements
 
 - Android 7.0 or newer.
-- USB OTG support.
-- USB OTG adapter or compatible connection.
-- Target device with supported ADB or Fastboot interface.
-- USB debugging authorization for ADB operations.
+- USB OTG support and an OTG adapter or compatible cable.
+- A target device exposing an ADB or Fastboot interface.
+- USB debugging authorisation for ADB operations.
 
-📥 Installation
+## Installation
 
-1. Download the release APK.
-2. Install Shelby Recovery ADB Tool on your Android device.
+1. Download the release APK from [Releases](../../releases).
+2. Install it on the Android device.
 3. Connect the target device through USB OTG.
-4. Grant the required USB permissions.
-5. Authorize USB debugging on the target device when requested.
+4. Grant the requested USB permissions.
+5. Authorise USB debugging on the target device when prompted.
 
-⚠️ Important Warning
-
-- Flashing operations modify device partitions.
-- Incorrect images can cause bootloops or device failure.
-- Always keep a backup of important data and stock firmware.
-- Use firmware and images compatible with your device.
-- Do not disconnect USB during flashing.
-- Some operations require a device that supports Fastbootd.
-- Flashing sensitive partitions carries additional risks.
-
-Use this tool at your own risk.
-
-🏗️ Built With
+## Build
 
 - Kotlin
 - Jetpack Compose
 - Android USB Host API
-- Native ADB Protocol
-- Native Fastboot Protocol
+- Native ADB and Fastboot protocol implementations
 - Gradle
 
-Independent Android tool development project.
+The v1.9 source archive is attached to the release.
 
-📜 License
+## Warning
 
-This project is licensed under the MIT License.
+Flashing modifies device partitions. Incorrect images can cause boot loops or
+device failure. Keep a backup of important data and stock firmware, use images
+that match the device, and do not disconnect USB during a flash. Some operations
+require Fastbootd support. Use the tool at your own risk.
 
-See the "LICENSE" (LICENSE) file for details.
+## License
 
-⭐ Support the Project
-
-If you find Shelby Recovery ADB Tool useful:
-
-- Star this repository.
-- Share the project.
-- Report bugs and issues.
-- Stay tuned for upcoming updates and releases.
-
----
-
-Shelby Recovery ADB Tool — Android Device Management, Without a PC.
-
-More updates and improvements are on the way! 🚀
+MIT — see [LICENSE.txt](LICENSE.txt).
