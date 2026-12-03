@@ -96,6 +96,16 @@ while the underlying protocol implementation stays generic.
 4. Grant the requested USB permissions.
 5. Authorise USB debugging on the target device when prompted.
 
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `Source/Shelby_v1.9_Android/` | Gradle project: Kotlin sources, Jetpack Compose UI, ADB and Fastboot protocol implementations |
+| `APK/` | Release and debug APK builds |
+| `CHANGELOG.md` | Version history |
+| `VERIFICATION.md` | Build, checksum and signing certificate record |
+| `SHA256SUMS.txt` | SHA-256 checksums for the APK builds |
+
 ## Build
 
 - Kotlin
@@ -104,7 +114,9 @@ while the underlying protocol implementation stays generic.
 - Native ADB and Fastboot protocol implementations
 - Gradle
 
-The v1.9 source archive is attached to the release.
+Open `Source/Shelby_v1.9_Android` in Android Studio, sync Gradle, and build the
+debug or release variant. Release signing material is not published in this
+repository.
 
 ## Warning
 

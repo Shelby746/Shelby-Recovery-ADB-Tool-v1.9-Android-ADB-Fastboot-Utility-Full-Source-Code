@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Broad net: every vendor-specific interface class, so the attach prompt fires for
+         ADB/fastboot targets regardless of vendor. Real classification happens in UsbDetector. -->
+    <usb-device class="255" subclass="66" protocol="1" />
+    <usb-device class="255" subclass="66" protocol="3" />
+    <usb-device class="255" subclass="66" protocol="0" />
+    <usb-device class="255" subclass="66" />
+    <usb-device class="255" />
+
+    <!-- Vendor IDs, decimal. 0x18D1 Google, 0x04E8 Samsung, 0x0BB4 HTC,
+         0x0E8D MediaTek, 0x2717 Xiaomi, 0x05C6 Qualcomm, 0x1004 LG,
+         0x0FCE Sony Ericsson, 0x1EBF Transsion, 0x12D1 Huawei,
+         0x22D9 OPPO, 0x2A70 OnePlus, 0x0489 Sony/Foxconn -->
+    <usb-device vendor-id="6353" />
+    <usb-device vendor-id="1256" />
+    <usb-device vendor-id="2996" />
+    <usb-device vendor-id="3725" />
+    <usb-device vendor-id="10007" />
+    <usb-device vendor-id="1478" />
+    <usb-device vendor-id="4100" />
+    <usb-device vendor-id="4046" />
+    <usb-device vendor-id="7871" />
+    <usb-device vendor-id="4817" />
+    <usb-device vendor-id="8921" />
+    <usb-device vendor-id="10864" />
+    <usb-device vendor-id="1161" />
+</resources>

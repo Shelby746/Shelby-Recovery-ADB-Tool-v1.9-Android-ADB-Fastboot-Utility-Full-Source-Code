@@ -1,0 +1,17 @@
+Shelby Recovery ADB Tool v1.9 — SHA-256
+
+0318cd2e813f8a736cc9fb5dbedfeb0c414f5a335330e21374ee6f149356d9e7  APK/Shelby_ADB_Tool_v1.9-release.apk    (6,892,614 bytes)
+597ec2d27d659d3ddbc584bd3f95ac879be39e912b9492bf90971e78f4f9dabe  APK/Shelby_ADB_Tool_v1.9-debug.apk      (10,287,533 bytes)
+452eec051700692a21d00585e1bab61d7b9556059515b16e8eef2a1d96bcaaef  Shelby_v1.9_Android_source.zip          (890,075 bytes)
+
+Release APK signing certificate
+  DN       CN=Shelby, OU=Android, O=Shelby, L=Kochi, ST=Kerala, C=IN
+  SHA-256  7a0c943f06d51d7b992c8797c006e7f1e4bc1990ad8215e8e3e48e1185e87f3f
+  SHA-1    eb4410d985f9531ba7fd4b6bbc1d381cec40e041
+
+Verify with:
+  certutil -hashfile APK\Shelby_ADB_Tool_v1.9-release.apk SHA256
+  apksigner verify --print-certs APK\Shelby_ADB_Tool_v1.9-release.apk
+
+The source zip carries no keystore/keystore.properties. The signing key lives in keystore\
+next to this file; .gitignore already excludes it, keep it out of any public repo.

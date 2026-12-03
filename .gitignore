@@ -1,0 +1,12 @@
+# Signing material is not published
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Build output and local configuration
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
