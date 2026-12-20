@@ -1,3 +1,11 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A84FF,100:6C5CE7&height=210&section=header&text=SHELBY%20RECOVERY%20ADB%20TOOL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%207.0%2B%20%E2%80%A2%20Native%20ADB%20%26%20Fastboot%20over%20USB%20OTG&descAlignY=58&descSize=17" width="100%" alt="SHELBY RECOVERY ADB TOOL — Android 7.0+ • Native ADB & Fastboot over USB OTG" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=0A84FF&center=true&vCenter=true&width=680&lines=Native%20ADB%20and%20Fastboot%20over%20USB%20OTG;No%20PC%20%E2%80%A2%20No%20external%20ADB%20binary;GSI%20flash%20%E2%80%A2%20Root%20and%20unroot;Kotlin%20%E2%80%A2%20Jetpack%20Compose" alt="Typing animation" />
+</div>
+
 <h1 align="center">Shelby Recovery ADB Tool</h1>
 
 <p align="center">
@@ -6,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Android%207.0%2B-3DDC84?style=flat-square" alt="Android 7.0+" />
-  <img src="https://img.shields.io/badge/language-Kotlin-7F52FF?style=flat-square" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=flat-square" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/version-1.9-0A84FF?style=flat-square" alt="Version 1.9" />
-  <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license" />
+  <img src="https://img.shields.io/badge/Android%207.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Version%201.9-0A84FF?style=for-the-badge&logo=statuspage&logoColor=white" alt="Version 1.9" />
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT license" /></a>
 </p>
 
 <p align="center">
